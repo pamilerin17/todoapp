@@ -1,0 +1,16 @@
+{
+  "name": "TodoApp",
+  "private": true,
+  "main": "./index.tsx",
+  "dependencies": {
+    "expo": "51.0.31",
+    "react": "18.2.0",
+    "react-native": "0.74.3",
+    "react-native-paper": "5.12.5",
+    "@react-native-async-storage/async-storage": "1.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "~18.2.45",
+    "typescript": "~5.9.2"
+  }
+}
